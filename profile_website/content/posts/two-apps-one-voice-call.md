@@ -39,6 +39,26 @@ That was earlier in the week. This Sunday morning I came back with a second idea
 
 About an hour after I described it, the Video Library was live.
 
+## First, the code went to GitHub
+
+Before any talk of deployment, I wanted the code somewhere real — in my own GitHub, where I could see it, version it, and own it. An app that only lives inside a chat isn't really mine yet.
+
+So I gave Muse access to my GitHub and asked it to push both apps there, each into its own repository. Simple enough — or so I thought.
+
+This is where the morning got interesting, because it didn't work. Not once, but over and over, in a way that was genuinely confusing.
+
+The first surprise: connecting GitHub and installing the GitHub app turn out to be two different things, and nothing tells you that. The authorization went through fine — Muse could see my account — but the moment it tried to create the two repositories, GitHub blocked it. The app could read, but it couldn't write. So I created the two empty repos myself, `speaking-practice` and `video-library`, and told Muse to try again.
+
+It failed again. Same permission error, both repos still empty. I disconnected GitHub and reconnected it. Same result. I did it a second time. Same result. Reconnecting felt like it should fix something — it fixed nothing, because the connection was never the problem.
+
+The problem was hiding in GitHub's settings. Under Applications there are three tabs, and they sound almost identical: Install GitHub Apps, Authorized GitHub Apps, and Authorized OAuth Apps. The Muse app showed up under Authorized GitHub Apps — which only means it can act on my behalf. There is no repository picker on that page at all. The picker lives under Install GitHub Apps, and the app simply wasn't installed there. I'd authorized something that was never actually installed.
+
+Once I installed it and picked the two repos, the whole thing unblocked in minutes. Muse pushed both apps straight in — 24 files for Speaking Practice, 23 for Video Library — and just like that, they were real projects: in my account, under my name, with a history I could come back to.
+
+I like this part of the story because it's the honest version of building with AI. It wasn't a straight line from idea to deployed app. There was a genuinely confusing half hour where the error message said one thing, the settings page said another, and the fix was a distinction — authorized versus installed — that GitHub doesn't bother to explain. We figured it out by talking it through, the same way the rest of the morning worked.
+
+And it mattered more than it might sound. Everything after that — the deployment, the databases, the domains — was built on code I actually owned, in repositories I control. The apps were no longer just something a chat session had made.
+
 ## Then I asked the question that mattered
 
 The apps worked, but they lived inside Muse. I wanted them on my own domain, on real infrastructure, with real databases — something I could actually use every day and trust with my data.
