@@ -360,6 +360,54 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
         answer: 'No. It is an educational estimate for Canada in 2026 from the numbers you type. It does not file a return or look up your ACB. Confirm figures with the CRA and a qualified professional before you sell.'
       }
     ]
+  },
+  'land-transfer-tax-calculator': {
+    title: 'Land Transfer Tax Calculator (Canada, 2026) | Prishan Fernando',
+    description: 'Land transfer tax calculator for Canada in 2026: BC property transfer tax, Ontario LTT, Toronto MLTT, and land-titles fees. Not tax or legal advice.',
+    heading: 'How this land transfer tax calculator works',
+    paragraphs: [
+      'This page estimates the tax or registration fee you pay when you buy residential property in Canada in 2026. Pick any of the 13 provinces and territories. British Columbia is the default because that is where I live and because a Metro Vancouver condo is the worked example on the companion post. It is a planning sketch from the numbers you type, not a quote from a lawyer or land-titles office, and not financial, legal or tax advice.',
+      'British Columbia charges Property Transfer Tax on fair market value: 1% on the first $200,000, 2% from there to $2 million, 3% above $2 million, plus a further 2% on the residential portion over $3 million. A qualifying first-time buyer (April 1, 2024+) is exempt on the first $500,000, then gets an $8,000 exemption up to $835,000, phasing out to $860,000. A qualifying newly built principal residence is fully exempt to $1,100,000, phasing out to $1,150,000. Those two exemptions cannot be stacked; the tool applies the larger. Foreign nationals, foreign corporations and taxable trustees also pay an additional 20% in specified regional districts, including Metro Vancouver.',
+      'Ontario charges land transfer tax on the value of the consideration. For a typical home or condo the 2017 rates apply: 0.5%, 1%, 1.5%, 2%, and 2.5% over $2 million. A qualifying first-time buyer can refund up to $4,000 of that tax. In the City of Toronto you also pay Municipal Land Transfer Tax, with a first-time rebate of up to $4,475, and high-value residential MLTT rates from 1 April 2026. Ontario’s Non-Resident Speculation Tax is 25% of the consideration; Toronto adds a 10% municipal NRST from 1 January 2025. Manitoba, New Brunswick, Nova Scotia, Prince Edward Island and Quebec levy their own transfer taxes or municipal deed taxes. Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, the Northwest Territories and Nunavut do not — they charge land-titles or registry fees instead, and the tool computes those formulas.',
+      'Enter the purchase price. If fair market value or assessed value is different, put that in the second box: B.C. and Manitoba tax FMV, Quebec / New Brunswick / P.E.I. use the greater of price and value, Ontario uses the price. Tick first-time buyer where that province has a program (B.C., Ontario, P.E.I.). Tick newly built only in B.C. Tick Toronto or Montréal when those higher municipal rates apply. Nova Scotia’s deed transfer tax is municipal — the default is Halifax at 1.5% from Service Nova Scotia’s July 2026 list; pick 1.0% or 1.25% if that is your municipality.',
+      'The result is tax before relief, exemptions or refunds applied, net tax, any foreign-buyer surtax, registration fees, the total payable, and the effective rate. A bracket table shows each slice. A cash-to-close note reminds you this is usually paid through the lawyer or notary at registration, and that legal fees, title insurance, property-tax adjustments and CMHC are not in the number.',
+      'First-time buyers should also look at the RRSP Home Buyers’ Plan and the FHSA on the RRSP vs TFSA vs FHSA calculator on this site. Mortgage size still has to work after you write this cheque — that is the mortgage calculator and the mortgage renewal calculator. Confirm eligibility, occupancy, and the exact statement of adjustments with your lawyer or notary. This is not financial, legal or tax advice.'
+    ],
+    relatedPosts: [
+      { path: '/posts/land-transfer-tax-calculator-canada-2026', title: 'Land Transfer Tax Calculator (Canada 2026)' },
+      { path: '/tools/mortgage-calculator', title: 'Mortgage Calculator' },
+      { path: '/tools/mortgage-renewal-calculator', title: 'Mortgage Renewal Calculator (Canada, 2026)' },
+      { path: '/tools/heloc-mortgage-calculator', title: 'HELOC vs Mortgage Calculator' },
+      { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator' },
+      { path: '/posts/rrsp-vs-tfsa-vs-fhsa-calculator-canada-2026', title: 'RRSP vs TFSA vs FHSA Calculator (Canada 2026)' },
+      { path: '/posts/mortgage-renewal-calculator-canada-2026', title: 'Mortgage Renewal Calculator (Canada 2026)' }
+    ],
+    faqs: [
+      {
+        question: 'Which provinces and territories does this land transfer tax calculator cover?',
+        answer: 'All 13. B.C. Property Transfer Tax, Ontario LTT plus optional Toronto MLTT, Manitoba LTT, Quebec welcome tax (with a Montréal toggle), New Brunswick’s 1% tax, Nova Scotia municipal deed transfer tax, P.E.I. transfer tax, and land-titles or registry fees for Alberta, Saskatchewan, Newfoundland and Labrador, Yukon, NWT, and Nunavut.'
+      },
+      {
+        question: 'How is B.C. property transfer tax calculated in 2026?',
+        answer: 'On fair market value: 1% to $200,000, 2% to $2 million, 3% above $2 million, plus a further 2% on the residential portion over $3 million. First-time and newly built exemptions use the April 1, 2024 thresholds. Additional 20% PTT applies to foreign entities in specified regional districts.'
+      },
+      {
+        question: 'What is Ontario land transfer tax, and how does Toronto MLTT stack?',
+        answer: 'Ontario LTT on a typical home is 0.5% / 1% / 1.5% / 2%, then 2.5% over $2 million. A first-time buyer can refund up to $4,000. In Toronto you also pay MLTT (rebate up to $4,475). Foreign buyers pay Ontario NRST at 25% and, in Toronto, municipal NRST at 10%.'
+      },
+      {
+        question: 'Do Alberta and Saskatchewan have a land transfer tax?',
+        answer: 'No. Alberta charges a Land Titles transfer fee of $50 plus $5 per $5,000 of value. Saskatchewan’s ISC title-transfer fee is 0.4% of value for titles above $6,300 (fee table effective 15 April 2026). The calculator shows those fees, not a tax of zero with a shrug.'
+      },
+      {
+        question: 'Can I use the RRSP Home Buyers’ Plan or an FHSA with this tax?',
+        answer: 'This page only estimates the transfer tax or registration fee. First-time buyers may also use an FHSA or the RRSP Home Buyers’ Plan for the down payment. Those are separate CRA programs — run them on the RRSP vs TFSA vs FHSA calculator, then come back here for the tax at closing.'
+      },
+      {
+        question: 'Is this official software, a legal quote, or tax advice?',
+        answer: 'No. It is an educational estimate for Canada in 2026 from the numbers you type. Rates are taken from official government pages cited on the tool. Eligibility, occupancy, and mixed-use property can change the result. Confirm with your lawyer or notary before you close.'
+      }
+    ]
   }
 }
 

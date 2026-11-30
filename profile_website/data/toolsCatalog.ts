@@ -89,6 +89,15 @@ export const TOOLS: ToolCard[] = [
     category: 'finance'
   },
   {
+    slug: 'land-transfer-tax-calculator',
+    path: '/tools/land-transfer-tax-calculator',
+    title: 'Land Transfer Tax Calculator (Canada, 2026)',
+    description: 'Estimate BC property transfer tax, Ontario LTT and Toronto MLTT, Quebec welcome tax, and land-titles fees for every province and territory.',
+    cta: 'Open calculator →',
+    icon: 'calculator',
+    category: 'finance'
+  },
+  {
     slug: 'rental-application',
     path: '/tools/rental-application',
     title: 'Rental Application',
