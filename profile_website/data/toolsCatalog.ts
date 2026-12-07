@@ -80,6 +80,15 @@ export const TOOLS: ToolCard[] = [
     category: 'finance'
   },
   {
+    slug: 'tfsa-contribution-room-calculator',
+    path: '/tools/tfsa-contribution-room-calculator',
+    title: 'TFSA Contribution Room Calculator (Canada, 2027)',
+    description: 'Estimate 2027 TFSA room from age, residency, contributions, and withdrawals. Official 2009–2027 limits, withdrawal add-back, and over-contribution warning.',
+    cta: 'Open calculator →',
+    icon: 'calculator',
+    category: 'finance'
+  },
+  {
     slug: 'smith-manoeuvre-calculator',
     path: '/tools/smith-manoeuvre-calculator',
     title: 'Smith Manoeuvre Calculator (Canada, 2026)',
