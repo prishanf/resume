@@ -28,6 +28,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       'The model does not include every credit or deduction. It does not apply GST/HST credits, medical expenses, tuition, northern residents amounts, alternative minimum tax, or corporate tax. Only ON, BC, AB, and QC are available. Confirm anything that matters with the CRA and a qualified professional. This is not financial or tax advice.'
     ],
     relatedPosts: [
+      { path: '/tools/tfsa-contribution-room-calculator', title: 'TFSA Contribution Room Calculator (Canada, 2027)' },
       { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
       { path: '/posts/canadian-income-rrsp-tax-strategies', title: 'Canadian income, RRSP, and tax strategies' },
@@ -164,6 +165,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       'The model holds the return constant and ignores fees, inflation, OAS/GIS clawback, RRSP withholding on a cash withdrawal, Home Buyers’ Plan repayments, and non-qualifying FHSA withdrawals. Confirm room, deadlines, and eligibility with the CRA and a qualified professional before you contribute. This is not financial advice.'
     ],
     relatedPosts: [
+      { path: '/tools/tfsa-contribution-room-calculator', title: 'TFSA Contribution Room Calculator (Canada, 2027)' },
       { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
       { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
@@ -311,6 +313,61 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       }
     ]
   },
+  'tfsa-contribution-room-calculator': {
+    title: 'TFSA Contribution Room Calculator (Canada, 2027) | Prishan Fernando',
+    description: 'Estimate 2027 TFSA contribution room from age, residency, contributions, and withdrawals. Official 2009–2027 CRA limits. Over-contribution warning. Not financial advice.',
+    heading: 'How this TFSA contribution room calculator works',
+    paragraphs: [
+      'This page estimates 2027 Tax-Free Savings Account contribution room from the year you turned 18, the year you became a Canadian resident, optional full years as a non-resident, and the contributions and withdrawals you type. The 2027 annual dollar limit is $7,500. It is a planning sketch from your own records, not a lookup of CRA My Account, and not financial, tax, or legal advice.',
+      'Room is the current year’s dollar limit, plus unused room from previous years, plus withdrawals made in the previous calendar year, minus contributions already made this year. Qualifying transfers, exempt contributions, and specified distributions do not change room. Room starts the calendar year you turn 18 and are a resident with a valid SIN, and not before 2009. A new resident who is already 18 starts the year they become resident. No new annual dollar limit is added for a year you are a non-resident the entire year. Unused room carries forward indefinitely. Investment gains and losses do not change room.',
+      'Use simple totals if you know lifetime contributions, how much of that is 2027, withdrawals from years before 2027, and withdrawals this year. Use the year-by-year table if you have issuer statements. The result is lifetime room granted, room available today, how much of this year’s withdrawals is added back on 1 January 2028, and — if contributions exceed room — an estimate of the 1% per-month tax on the highest excess TFSA amount in a month.',
+      'Someone 18 or older and resident since 2009 has $116,500 of cumulative room as of 1 January 2027, before counting what they actually contributed or withdrew. The 2026 dollar limit was $7,000. Both figures come from the CRA MP, RRSP, and TFSA limits table. Confirm the 2027 limit there if you are reading this later.',
+      'Withdrawals do not restore room until 1 January of the next year. Re-contributing in the same year without unused room is an over-contribution. CRA My Account often lags until the spring after your issuer reports, so January is the season to use your own records. This is not financial advice. Confirm anything that matters with the CRA and a qualified professional before you contribute.'
+    ],
+    relatedPosts: [
+      { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator (Canada, 2026)' },
+      { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
+      { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
+      { path: '/posts/tfsa-contribution-room-calculator-canada-2027', title: 'TFSA Contribution Room Calculator (Canada 2027)' },
+      { path: '/posts/rrsp-vs-tfsa-vs-fhsa-calculator-canada-2026', title: 'RRSP vs TFSA vs FHSA Calculator (Canada 2026)' },
+      { path: '/posts/canadian-20k-investment-tax-guide-2026', title: 'The 2026 Canadian investment playbook' },
+      { path: '/posts/debt-vs-invest-2026', title: 'Pay down debt or invest extra cash' }
+    ],
+    faqs: [
+      {
+        question: 'What is the TFSA dollar limit for 2027?',
+        answer: 'The CRA MP, RRSP, and TFSA limits table lists $7,500 for 2027. The 2026 limit was $7,000. That $7,500 is added on 1 January 2027, on top of unused room and last year’s withdrawals.'
+      },
+      {
+        question: 'How much cumulative TFSA room is there if I have been 18 and resident since 2009?',
+        answer: 'As of 1 January 2027, $116,500 of annual dollar limits have been granted since 2009. What you can still contribute is that total minus your lifetime contributions plus withdrawals from years before 2027.'
+      },
+      {
+        question: 'When do TFSA withdrawals come back as room?',
+        answer: 'On 1 January of the following calendar year, not the day you take the money out. Re-contributing in the same year without unused room is an over-contribution. A qualifying transfer between TFSAs is not a withdrawal.'
+      },
+      {
+        question: 'What is the over-contribution penalty?',
+        answer: 'CRA charges 1% per month on the highest excess TFSA amount in each month the excess remains, including the month you withdraw it. The calculator estimates that tax from the month count you type. Withdraw the excess as soon as you can and file a TFSA Return if you owe the tax.'
+      },
+      {
+        question: 'Do I get TFSA room for years I was a non-resident?',
+        answer: 'No new annual dollar limit is added for a calendar year you were a non-resident the entire year. If you were resident for part of the year, you still get that year’s dollar limit. Do not contribute while a non-resident.'
+      },
+      {
+        question: 'Should I trust this number or CRA My Account?',
+        answer: 'CRA My Account is the source of truth, but it often lags until the spring after your issuer reports the prior year. In January and February, calculate from your own records as this page does, then compare with My Account when it updates.'
+      },
+      {
+        question: 'How is TFSA room different from RRSP or FHSA room?',
+        answer: 'TFSA room is a calendar-year dollar limit plus unused room plus last year’s withdrawals. It does not depend on your salary. RRSP room uses 18% of prior-year earned income and a 60-day hangover into the next year. FHSA room is $8,000 a year and $40,000 lifetime for eligible first-time home buyers. Use the RRSP vs TFSA vs FHSA calculator if the question is which account to fund.'
+      },
+      {
+        question: 'Is this official CRA software or financial advice?',
+        answer: 'No. It is an educational estimate for Canada in 2027 from the numbers you type. It does not file a return or look up your room. Confirm figures with the CRA and a qualified professional before you contribute.'
+      }
+    ]
+  },
   'capital-gains-tax-calculator': {
     title: 'Capital Gains Tax Calculator (Canada, 2026) | Prishan Fernando',
     description: 'Estimate 2026 Canadian capital-gains tax and year-end tax-loss harvesting for any province or territory. 50% inclusion; not tax advice.',
@@ -323,6 +380,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       'Enter the ACB you actually have. Identical properties (shares of the same class, units of the same ETF) must be averaged; this page does not rebuild that average. The principal residence exemption and the lifetime capital gains exemption on qualified small-business, farm, or fishing property are out of scope. Confirm ACB, settlement, and filing with the CRA and a qualified professional. This is not financial or tax advice.'
     ],
     relatedPosts: [
+      { path: '/tools/tfsa-contribution-room-calculator', title: 'TFSA Contribution Room Calculator (Canada, 2027)' },
       { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
       { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
