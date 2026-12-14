@@ -21,6 +21,7 @@ const STATIC_PATHS = [
   '/tools/canadian-tax-calculator',
   '/tools/heloc-mortgage-calculator',
   '/tools/rrsp-vs-tfsa-calculator',
+  '/tools/rrsp-tax-refund-calculator',
   '/tools/capital-gains-tax-calculator',
   '/tools/smith-manoeuvre-calculator',
   '/tools/rental-application',
