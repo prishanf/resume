@@ -71,6 +71,15 @@ export const TOOLS: ToolCard[] = [
     category: 'finance'
   },
   {
+    slug: 'rrsp-tax-refund-calculator',
+    path: '/tools/rrsp-tax-refund-calculator',
+    title: 'RRSP Tax Refund Calculator (BC, 2026)',
+    description: 'Estimate the 2026 tax refund from an RRSP contribution before the March 1, 2027 deadline. Federal + provincial savings, net cost, and where extra dollars cross a bracket.',
+    cta: 'Open calculator →',
+    icon: 'calculator',
+    category: 'finance'
+  },
+  {
     slug: 'capital-gains-tax-calculator',
     path: '/tools/capital-gains-tax-calculator',
     title: 'Capital Gains Tax Calculator (Canada, 2026)',
@@ -93,6 +102,15 @@ export const TOOLS: ToolCard[] = [
     path: '/tools/smith-manoeuvre-calculator',
     title: 'Smith Manoeuvre Calculator (Canada, 2026)',
     description: 'Estimate deductible HELOC interest, the tax refund, and net worth versus a plain mortgage for any province or territory.',
+    cta: 'Open calculator →',
+    icon: 'calculator',
+    category: 'finance'
+  },
+  {
+    slug: 'land-transfer-tax-calculator',
+    path: '/tools/land-transfer-tax-calculator',
+    title: 'Land Transfer Tax Calculator (Canada, 2026)',
+    description: 'Estimate BC property transfer tax, Ontario LTT and Toronto MLTT, Quebec welcome tax, and land-titles fees for every province and territory.',
     cta: 'Open calculator →',
     icon: 'calculator',
     category: 'finance'

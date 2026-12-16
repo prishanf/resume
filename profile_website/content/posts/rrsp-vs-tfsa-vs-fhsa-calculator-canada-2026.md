@@ -109,7 +109,7 @@ The [Home Buyers’ Plan](https://www.canada.ca/en/revenue-agency/services/tax/i
 
 It is not a forecast, a filing product, or advice. Returns are a slider. Your room is in My Account, not in my JavaScript. OAS clawback, GIS, unused FHSA-to-RRSP transfers, and “I might need this cash in three years” are all real life and none of them are in the table.
 
-If you want the underlying tax math, use the [Canadian tax calculator](/tools/canadian-tax-calculator/) — that page still lists Ontario, BC, Alberta, and Quebec. This comparison tool is the one that covers all 13. For the broader “how is this income even taxed” walkthrough, I still point people at [Canadian income, RRSP, and tax strategies](/posts/canadian-income-rrsp-tax-strategies/), the [$20k investment playbook](/posts/canadian-20k-investment-tax-guide-2026/), and [pay down debt or invest](/posts/debt-vs-invest-2026/).
+If you want the underlying tax math, use the [Canadian tax calculator](/tools/canadian-tax-calculator/) — that page still lists Ontario, BC, Alberta, and Quebec. This comparison tool is the one that covers all 13. If the question is only “how big is the 2026 refund if I contribute before 1 March 2027, and is there a better amount?”, that is the [RRSP tax refund calculator](/tools/rrsp-tax-refund-calculator/). For the broader “how is this income even taxed” walkthrough, I still point people at [Canadian income, RRSP, and tax strategies](/posts/canadian-income-rrsp-tax-strategies/), the [$20k investment playbook](/posts/canadian-20k-investment-tax-guide-2026/), and [pay down debt or invest](/posts/debt-vs-invest-2026/).
 
 I built the comparison because I was tired of doing it in a scratch file. If you are staring at the same $7,000, pick your province and borrow the tool.
 

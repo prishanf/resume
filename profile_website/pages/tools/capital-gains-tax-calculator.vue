@@ -25,6 +25,9 @@
           <NuxtLink to="/tools/rrsp-vs-tfsa-calculator" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             RRSP vs TFSA vs FHSA →
           </NuxtLink>
+          <NuxtLink to="/tools/rrsp-tax-refund-calculator" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
+            RRSP tax refund →
+          </NuxtLink>
           <NuxtLink to="/posts/canadian-20k-investment-tax-guide-2026" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             Investment playbook →
           </NuxtLink>

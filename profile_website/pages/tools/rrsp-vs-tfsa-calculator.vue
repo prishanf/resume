@@ -19,6 +19,9 @@
           <NuxtLink to="/posts/rrsp-vs-tfsa-vs-fhsa-calculator-canada-2026" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             How I use this calculator →
           </NuxtLink>
+          <NuxtLink to="/tools/rrsp-tax-refund-calculator" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
+            RRSP tax refund →
+          </NuxtLink>
           <NuxtLink to="/posts/canadian-income-rrsp-tax-strategies" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             Income, RRSP, and tax strategies →
           </NuxtLink>
