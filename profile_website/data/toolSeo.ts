@@ -28,6 +28,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       'The model does not include every credit or deduction. It does not apply GST/HST credits, medical expenses, tuition, northern residents amounts, alternative minimum tax, or corporate tax. Only ON, BC, AB, and QC are available. Confirm anything that matters with the CRA and a qualified professional. This is not financial or tax advice.'
     ],
     relatedPosts: [
+      { path: '/tools/rrsp-tax-refund-calculator', title: 'RRSP Tax Refund Calculator (BC, 2026)' },
       { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
       { path: '/posts/canadian-income-rrsp-tax-strategies', title: 'Canadian income, RRSP, and tax strategies' },
@@ -164,6 +165,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       'The model holds the return constant and ignores fees, inflation, OAS/GIS clawback, RRSP withholding on a cash withdrawal, Home Buyers’ Plan repayments, and non-qualifying FHSA withdrawals. Confirm room, deadlines, and eligibility with the CRA and a qualified professional before you contribute. This is not financial advice.'
     ],
     relatedPosts: [
+      { path: '/tools/rrsp-tax-refund-calculator', title: 'RRSP Tax Refund Calculator (BC, 2026)' },
       { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
       { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
@@ -204,6 +206,57 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       {
         question: 'Is this official CRA software or financial advice?',
         answer: 'No. It is an educational estimate for Canada in 2026 from the numbers you type. It does not file a return or look up your room. Confirm figures with the CRA and a qualified professional before you act.'
+      }
+    ]
+  },
+  'rrsp-tax-refund-calculator': {
+    title: 'RRSP Tax Refund Calculator (BC, 2026) | Prishan Fernando',
+    description: 'Estimate 2026 RRSP tax refund for BC or any province. Federal + provincial savings, net cost, and where extra contributions save less. Not tax advice.',
+    heading: 'How this RRSP tax refund calculator works',
+    paragraphs: [
+      'This page estimates the 2026 Canadian income-tax refund from an RRSP contribution made by 1 March 2027. That is the CRA deadline for amounts you want to deduct on the 2026 return. Pick a province or territory (British Columbia is the default), enter 2026 employment or other income, the contribution, and the RRSP deduction limit from your notice of assessment. Optional boxes cover income tax already withheld (T4 box 22) and whether the refund is reinvested in a TFSA or as an extra same-year RRSP contribution. The result is the federal plus provincial tax saved by the deduction, the combined savings rate before and after, the after-tax cost of the contribution, and a table of refunds at several amounts so you can see where extra dollars cross a bracket. It is a planning sketch, not financial, tax, or legal advice.',
+      'Federal and provincial income tax come from the same 2026 engine as the Canadian tax calculator on this site. This page does not duplicate bracket tables. The refund is tax(income) minus tax(income minus the deductible amount). Payroll (CPP and EI) does not change. All 13 provinces and territories are available. 2026 federal bands used here are 14% to $58,523, 20.5% to $117,045, 26% to $181,440, 29% to $258,482, and 33% above that, with a basic personal amount of $16,452 (phased down between $181,440 and $258,482). British Columbia’s 2026 bands start at 5.60% to $50,363, then 7.70%, 10.50%, 12.29%, 14.70%, 16.80%, and 20.50%, with a basic personal amount of $13,216.',
+      'Only the lesser of the contribution and your deduction room is deducted for 2026. Room is not 18% of the income you type — that income is for this year’s tax. The 2026 dollar limit is $33,810; actual room is the lesser of 18% of prior-year earned income and that limit, plus unused room, minus pension adjustment. Paste the number from your notice of assessment or CRA My Account. Unused contributions can be deducted in a later year (Schedule 7). Unused amounts more than $2,000 above your deduction limit are generally taxed at 1% per month if you were 18 or older in 2026; the table flags that buffer.',
+      'The table and slider exist because a napkin “marginal rate times contribution” misses the cliff. Extra contributions still save tax after you drop a band — just less. The page names the next federal or provincial threshold and the contribution that would reach it. If that amount is inside your room, that is where the next dollar starts saving at a lower combined rate. If it is above your room, you stay in the current band through this year’s deductible maximum. Reinvesting in a TFSA assumes TFSA room (the 2026 annual add is $7,000). Reinvesting in an RRSP for 2026 is a gross-up: the extra has to be contributed before 1 March 2027, because the refund itself arrives after you file.',
+      'Income is modelled as employment income so the employee credits already in the tax engine stay in the baseline. Optional withholding is income tax only, not CPP or EI. The cheque estimate is withheld minus tax after the deduction. Spousal RRSP contributions use the contributor’s room, not the spouse’s. The Home Buyers’ Plan (up to $60,000) and Lifelong Learning Plan are out of scope here. Confirm room, deadlines, and any excess-contribution tax with the CRA and a qualified professional. This is not financial or tax advice.'
+    ],
+    relatedPosts: [
+      { path: '/posts/rrsp-tax-refund-calculator-bc-2026', title: 'RRSP tax refund calculator (BC, 2026)' },
+      { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator' },
+      { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
+      { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
+      { path: '/posts/rrsp-vs-tfsa-vs-fhsa-calculator-canada-2026', title: 'RRSP vs TFSA vs FHSA Calculator (Canada 2026)' },
+      { path: '/posts/canadian-income-rrsp-tax-strategies', title: 'Canadian income, RRSP, and tax strategies' },
+      { path: '/posts/canadian-20k-investment-tax-guide-2026', title: 'The 2026 Canadian investment playbook' }
+    ],
+    faqs: [
+      {
+        question: 'When is the RRSP deadline for the 2026 tax year?',
+        answer: '1 March 2027. Contributions from 3 March 2026 through that date can be deducted on the 2026 return. Later contributions belong to 2027.'
+      },
+      {
+        question: 'Which provinces and territories does this calculator cover?',
+        answer: 'All 13. British Columbia is the default. The province you pick is used for the 2026 federal plus provincial refund. The standalone Canadian tax calculator still lists Ontario, British Columbia, Alberta, and Quebec only.'
+      },
+      {
+        question: 'How is the refund calculated?',
+        answer: 'It reuses the 2026 federal and provincial engine from the Canadian tax calculator on this site. The refund is income tax with no RRSP minus income tax after deducting the lesser of your contribution and your deduction room. CPP and EI do not change.'
+      },
+      {
+        question: 'What is the 2026 RRSP dollar limit and the $2,000 buffer?',
+        answer: 'The published 2026 dollar limit is $33,810. Your personal room is on your notice of assessment. Unused contributions more than $2,000 above that room are generally taxed at 1% per month. The $2,000 buffer is for people who were 18 or older in 2026.'
+      },
+      {
+        question: 'Why would I wait to deduct a contribution in a later year?',
+        answer: 'If this year’s tax rate is lower than next year’s, you can contribute now (within room plus the buffer) and deduct later, when the same dollars save more. Unused contributions carry forward on Schedule 7. Do not confuse that with unused deduction room, which is a different line on the notice of assessment.'
+      },
+      {
+        question: 'Does reinvesting the refund in an RRSP happen automatically?',
+        answer: 'No. The 2026 refund arrives after you file. A same-year RRSP gross-up means contributing the extra before 1 March 2027 from cash you replenish later, and only if you still have 2026 room. The TFSA option models the refund as invested after you receive it, and assumes TFSA room.'
+      },
+      {
+        question: 'Is this official CRA software or tax advice?',
+        answer: 'No. It is an educational estimate for Canada in 2026 from the numbers you type. It does not file a return or look up your room. Confirm figures with the CRA and a qualified professional before you contribute.'
       }
     ]
   },
@@ -274,6 +327,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
       { path: '/tools/heloc-mortgage-calculator', title: 'HELOC vs Mortgage Calculator' },
       { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
       { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator' },
+      { path: '/tools/rrsp-tax-refund-calculator', title: 'RRSP Tax Refund Calculator (BC, 2026)' },
       { path: '/tools/capital-gains-tax-calculator', title: 'Capital Gains Tax Calculator (Canada, 2026)' },
       { path: '/posts/smith-manoeuvre-calculator-canada-2026', title: 'Smith Manoeuvre calculator (Canada 2026)' },
       { path: '/posts/borrowed-money-investing-experiment-333-five-weeks', title: 'I borrowed $8,500 and invested it' },
@@ -325,6 +379,7 @@ export const TOOL_SEO: Record<string, ToolSeoEntry> = {
     relatedPosts: [
       { path: '/tools/canadian-tax-calculator', title: 'Canadian Tax Calculator' },
       { path: '/tools/rrsp-vs-tfsa-calculator', title: 'RRSP vs TFSA vs FHSA Calculator' },
+      { path: '/tools/rrsp-tax-refund-calculator', title: 'RRSP Tax Refund Calculator (BC, 2026)' },
       { path: '/tools/smith-manoeuvre-calculator', title: 'Smith Manoeuvre Calculator (Canada, 2026)' },
       { path: '/posts/capital-gains-tax-calculator-canada-2026', title: 'Capital Gains Tax Calculator (Canada 2026)' },
       { path: '/posts/canadian-20k-investment-tax-guide-2026', title: 'The 2026 Canadian investment playbook' },

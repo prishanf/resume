@@ -19,6 +19,9 @@
           <NuxtLink to="/posts/canadian-income-rrsp-tax-strategies" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             Read: Canadian income, RRSP, and tax strategies →
           </NuxtLink>
+          <NuxtLink to="/tools/rrsp-tax-refund-calculator" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
+            RRSP tax refund →
+          </NuxtLink>
           <NuxtLink to="/posts/canadian-20k-investment-tax-guide-2026" class="inline-flex items-center text-sm font-semibold text-primary hover:underline">
             Investment playbook →
           </NuxtLink>

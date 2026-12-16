@@ -61,7 +61,7 @@ Use RRSP when:
 - **Low-income years** are often better for TFSA or paying down debt rather than RRSP.
 - You’re near **OAS clawback** and RRSP withdrawals would make it worse—sometimes deferring RRSP or drawing down in a planned way is smarter.
 
-The calculator lets you add an RRSP contribution and see how much your taxable income and tax drop, so you can judge whether the “refund” is worth it for your situation.
+The [Canadian Tax Calculator](/tools/canadian-tax-calculator/) lets you add an RRSP contribution and see how much your taxable income and tax drop. If the only question is the 2026 refund from a contribution before the 1 March 2027 deadline — and whether extra dollars still save at the same rate — use the [RRSP tax refund calculator](/tools/rrsp-tax-refund-calculator/).
 
 ---
 
