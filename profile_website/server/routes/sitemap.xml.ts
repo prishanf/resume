@@ -24,6 +24,7 @@ const STATIC_PATHS = [
   '/tools/rrsp-tax-refund-calculator',
   '/tools/capital-gains-tax-calculator',
   '/tools/smith-manoeuvre-calculator',
+  '/tools/land-transfer-tax-calculator',
   '/tools/rental-application',
   '/tools/todo-board',
   '/posts',
